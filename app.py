@@ -1,4 +1,4 @@
-"""LUMINA AI - Next-Gen AI-Powered Image Editing Platform.
+"""IMAGE AI STUDIO - Next-Gen AI-Powered Image Editing Platform.
 
 Frontend & Application Workflow built with Streamlit.
 Supports Natural Language Search, AI Vision Captioning, Multi-Version Tracking,
@@ -30,7 +30,7 @@ from seed_sample_data import seed_library
 # Page Configuration & Styling
 # ==============================================================================
 st.set_page_config(
-    page_title="Lumina AI | Visual Studio",
+    page_title="Image AI Studio | Visual Studio",
     page_icon="✨",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -75,7 +75,7 @@ with st.sidebar:
     <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
       <span style="font-size:2rem;">✨</span>
       <div>
-        <h2 style="margin:0; font-size:1.3rem; font-weight:800; background:linear-gradient(135deg, #6366f1, #ec4899); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">LUMINA AI</h2>
+        <h2 style="margin:0; font-size:1.3rem; font-weight:800; background:linear-gradient(135deg, #6366f1, #ec4899); -webkit-background-clip:text; -webkit-text-fill-color:transparent;">IMAGE AI STUDIO</h2>
         <span style="font-size:0.75rem; color:#94a3b8; text-transform:uppercase; letter-spacing:0.05em;">Generative Image Studio</span>
       </div>
     </div>
@@ -199,11 +199,11 @@ with st.sidebar:
 # Main Navigation Header & Tabs
 # ==============================================================================
 st.markdown("""
-<div class="lumina-header">
-  <div class="lumina-title">
-    <span>✨ LUMINA AI STUDIO</span>
+<div class="image-header">
+  <div class="image-title">
+    <span>✨ IMAGE AI STUDIO</span>
   </div>
-  <div class="lumina-subtitle">
+  <div class="image-subtitle">
     Next-generation visual editing platform powered by Vision & Generative AI APIs. Search in natural language, edit via prompts, and track version history.
   </div>
 </div>

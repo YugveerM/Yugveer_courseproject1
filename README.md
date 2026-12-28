@@ -1,4 +1,4 @@
-# ✨ Image AI — Next-Gen AI Image Editing Platform (MVP)
+# ✨ IMAGE AI STUDIO — Next-Gen AI Image Editing Platform (MVP)
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Frontend-Streamlit-FF4B4B.svg)](https://streamlit.io/)
@@ -67,7 +67,7 @@ flowchart TD
         V4[🧪 Prompt Playground & Docs]
     end
 
-    subgraph Backend_Services [Lumina AI Backend Engine]
+    subgraph Backend_Services [Image AI Studio Backend Engine]
         SM[Storage Manager & Version Tree]
         VC[Vision Captioner: GPT-4o / Gemini / Heuristics]
         PE[Prompt Engineering Synthesizer]

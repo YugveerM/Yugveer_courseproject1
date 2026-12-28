@@ -1,6 +1,6 @@
 # API Selection and Prompt Engineering Guide
 
-This document details the architectural decisions, API selection criteria, prompt engineering templates, and design trade-offs implemented in the **Lumina AI** Image Editing Platform.
+This document details the architectural decisions, API selection criteria, prompt engineering templates, and design trade-offs implemented in the **Image AI Studio** Image Editing Platform.
 
 ---
 

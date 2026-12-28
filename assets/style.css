@@ -1,5 +1,5 @@
 /* ==============================================================================
-   LUMINA AI - Modern Glassmorphism & High-Aesthetic Dark Theme CSS
+   IMAGE AI STUDIO - Modern Glassmorphism & High-Aesthetic Dark Theme CSS
    ============================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
@@ -26,7 +26,7 @@ html, body, [class*="css"] {
 }
 
 /* Sleek Header Banner */
-.lumina-header {
+.image-header {
   background: linear-gradient(180deg, rgba(30, 41, 64, 0.6) 0%, rgba(15, 23, 42, 0.3) 100%);
   border: 1px solid var(--border-subtle);
   backdrop-filter: blur(16px);
@@ -38,7 +38,7 @@ html, body, [class*="css"] {
   overflow: hidden;
 }
 
-.lumina-header::before {
+.image-header::before {
   content: '';
   position: absolute;
   top: 0;
@@ -48,7 +48,7 @@ html, body, [class*="css"] {
   background: var(--accent-gradient);
 }
 
-.lumina-title {
+.image-title {
   font-size: 2.2rem !important;
   font-weight: 800 !important;
   letter-spacing: -0.03em;
@@ -61,7 +61,7 @@ html, body, [class*="css"] {
   gap: 12px;
 }
 
-.lumina-subtitle {
+.image-subtitle {
   color: var(--text-muted);
   font-size: 0.98rem;
   margin-top: 6px;
